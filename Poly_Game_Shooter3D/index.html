@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Poly Shooter 3D: Survival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="damage-overlay"></div>
+
+    <div id="ui-container">
+        <div id="score-box">
+            <div class="label">SKOR MISI</div>
+            <div id="score">0</div>
+        </div>
+
+        <div id="health-box">
+            <div class="label">STATUS KESEHATAN</div>
+            <div class="bar-container">
+                <div id="health-bar"></div>
+            </div>
+            <div id="hp-text">100%</div>
+        </div>
+        
+        <div id="controls-hint">
+            WASD: Gerak | SPASI: Lompat | KLIK: Tembak
+        </div>
+    </div>
+
+    <div id="crosshair"></div>
+
+    <div id="menu">
+        <h1>POLY SHOOTER</h1>
+        <p>Pertahankan Area! Musuh menyerah dengan 1 tembakan.</p>
+        <button id="btn-start">MULAI OPERASI</button>
+    </div>
+
+    <div id="game-over">
+        <h1>MISSION FAILED</h1>
+        <div class="final-score-box">
+            SKOR AKHIR: <span id="final-score">0</span>
+        </div>
+        <button id="btn-restart">ULANGI MISI</button>
+    </div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+
+    <script type="module" src="game.js"></script>
+</body>
+</html>
